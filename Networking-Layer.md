@@ -1,13 +1,12 @@
-# Networking Layer
-
 One of the main core parts of this app, it allows to communicate via https protocol to the outside and retrieve the data required to show on the app.
+
 It has been completely redesigned and migrated to combine
 
-## Network Service
+# Network Service
 
 Base generic class where it main purpose is performing requests to the outside world. It was built by using protocol `ServiceManagerProtocol` and generics to handle decodable models.
 
-### Old Network Service (Deprecated)
+## Old Network Service (Deprecated)
 
 The old Network Service was built using `URLSession` to perform the request and a `completionHandler` to pass the data obtained to the code who called it.
 
@@ -37,7 +36,7 @@ class NetworkServiceManager: ServiceManagerProtocol {
 
 > **Note:** This network service is being deprecated.
 
-### New Network Service
+## New Network Service
 
 The newer version has a many advantages over the old one:
 
@@ -79,7 +78,7 @@ class NetworkServiceManager: ServiceManagerProtocol {
 }
 ```
 
-## Endpoint
+# Endpoint
 
 Is a new protocol added to have all the request params in just one place
 
@@ -93,7 +92,7 @@ public protocol Endpoint {
 }
 ```
 
-## MLEnvironment
+# MLEnvironment
 
 A simple enum to handle app environment.
 
@@ -120,7 +119,7 @@ extension MLEnvironment {
 ```
 
 
-## HTTPMethod
+# HTTPMethod
 
 A simple enum to declare all the available Http methods to be used for the requests.
 
