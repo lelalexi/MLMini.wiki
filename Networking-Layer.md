@@ -10,6 +10,8 @@ Base generic class where it main purpose is performing requests to the outside w
 
 The old Network Service was built using `URLSession` to perform the request and a `completionHandler` to pass the data obtained to the code who called it.
 
+Here is an example of how the `NetworkServiceManager` class used to be:
+
 ```Swift
 protocol ServiceManagerProtocol {
     func performRequest<T>(apiURL: URL, completionHandler: @escaping (T?, NetworkError?) -> Void) where T: Decodable, T: Encodable
@@ -43,6 +45,8 @@ The newer version has a many advantages over the old one:
 - The addition of an `Endpoint` param to handle all the needs of the request to be made.
 - Written in **Combine** Apple reactive framework.
 - Reduces noticeable the amount of code needed on the repositories.
+
+Here is an example of how the `NetworkServiceManager` class looks nowadaws:
 
 ```Swift
 protocol ServiceManagerProtocol {
@@ -118,7 +122,6 @@ extension MLEnvironment {
 }
 ```
 
-
 # HTTPMethod
 
 A simple enum to declare all the available Http methods to be used for the requests.
@@ -140,3 +143,80 @@ Currently it supports:
 * `PUT`
 * `DELETE`
 * `PATCH`
+
+# Repository
+
+This is the last part of our network layer, the conection between our features and the network service.
+The main purpose is to concentrate the Endpoint configuration, including path, HTTPMethod, headers, body, timeout, etc. And then doing the request, isolating who is using it and resulting in a simple method call. 
+
+With this, the Business logic part does not need to carry this task. Acomplishing **Single Responsability Principle or SRP** of `SOLID`.
+
+## Old Repository 
+
+The old repository used to have a lot of code, most of it was to configure the URL that our old Network service required.
+
+Here is an example of how the repository of `ProductList` Screen used to be:
+
+```Swift
+protocol ProductDetailRepositoryProtocol {
+    func getItemDescription(itemId: String, completionHandler: @escaping (ItemDescriptionModel?, Error?) -> Void)
+}
+
+class ProductDetailRepository: ProductDetailRepositoryProtocol {
+    var urlComponents: URLComponents = {
+        var urlComponents = URLComponents()
+        urlComponents.scheme = MLMiniConstants.API.SCHEME
+        urlComponents.host = MLMiniConstants.API.ML_HOST
+        urlComponents.path = MLMiniConstants.API.ML_MLA_DETAIL_PRODUCT_PATH
+        return urlComponents
+    }()
+    let service: ServiceManagerProtocol?
+  
+    required init(_ service: ServiceManagerProtocol){
+        self.service = service
+    }
+  
+    func getItemDescription(itemId: String, completionHandler: @escaping (ItemDescriptionModel?, Error?) -> Void) {
+        urlComponents.path = "\(MLMiniConstants.API.ML_MLA_DETAIL_PRODUCT_PATH)\(itemId)"
+  
+        if let url = urlComponents.url {
+            service?.performRequest(apiURL: url) { (response: ItemResponseModel?, error: Error?) -> Void in
+                if (error != nil){
+                    completionHandler(nil, error)
+                } else {
+                    completionHandler(response?.toModel(), nil)
+                }
+            }
+        } else {
+            completionHandler(nil,NetworkError.invalidUrl)
+        }
+    }
+}
+```
+
+
+## New Repository
+
+Newer repository is having noticeable less code than the old one, this is caused by the Endpoint entity carrying around all the URL assembly for us.
+
+Here is an example of how the repository of `ProductList` Screen looks nowadaws:
+
+```Swift
+protocol ProductListRepositoryProtocol {
+    func getProductListData(productName: String) -> AnyPublisher<APIResponseModel, NetworkError>
+}
+
+class ProductListRepository: ProductListRepositoryProtocol {
+    private let service: ServiceManagerProtocol
+  
+    required init(_ service: ServiceManagerProtocol){
+        self.service = service
+    }
+  
+    func getProductListData(productName: String) -> AnyPublisher<APIResponseModel, NetworkError> {
+        let parameters = [MLMiniConstants.API.ML_QUERY_PARAM: productName]
+        let endpoint = MLEndpoint(path: MLPath(path: MLMiniConstants.API.ML_MLA_PRODUCT_PATH, parameters: parameters))
+        return service.performRequest(endpoint: endpoint)
+    }
+}
+```
