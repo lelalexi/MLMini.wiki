@@ -2,7 +2,7 @@
 
 <Insertar diagrama de flujo aqui>
 
-### Search Screen
+### Search Screen <a name="SearchScreenID"></a>
 <img src="https://github.com/lelalexi/MLMini/assets/32463563/d1ac0427-0a01-4870-a686-4ce9da2b5de9" alt="MLMini Search Screen" width="250"/>
 
 
@@ -10,14 +10,14 @@ Simple screen with a text field and a search button, the main purpose is to allo
 
 It is swiftUI based and has been integrated into this UIKit project by wrapping it with a [UIHostingViewController](https://developer.apple.com/documentation/swiftui/uihostingcontroller)
 
-### Product List Screen
+### Product List Screen <a name="ProductListScreenID"></a>
 <img src="https://github.com/lelalexi/MLMini/assets/32463563/2dc3bc8a-2449-494f-af8f-98ff84cefc69" alt="MLMini Product List Screen" width="250"/>
 
 Shows a list of products for a given search result and gives users the ability to select one of those selected items to display the detail of that item.
 
 It is UIKit based with programmatic views and xibs for tableview rehusable cells.
 
-### Product Detail Screen
+### Product Detail Screen <a name="ProductDetailScreenID"></a>
 
 <img src="https://github.com/lelalexi/MLMini/assets/32463563/f66dddad-c33c-4a4c-9faa-d3f13c70b3de" alt="MLMini Search Screen" width="250"/>
 
@@ -39,7 +39,7 @@ To give the user a clear idea of what the app is doing at every moment, the app 
 
 Loadings Spinners are used at the time data is being requested. After this, if the result is successful, the correspondent screen is showed. Otherwise, a feedback screen with some informative data of the error is showed to the user.
 
-### Feedback Component
+### Feedback Component <a name="UserFeedbackComponentID"></a>
 
 This is one of the key component of the app. It consist of two cases: **No found** and **Misc Error**.
 
