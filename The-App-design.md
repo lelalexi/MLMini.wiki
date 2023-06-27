@@ -65,7 +65,7 @@ Misc Error feedback screen is shown everytime and anywhere in the app when reque
 
 Again, and in the same way as **No Found** feedback screen, this feedback makes the user aware of an error that has happened and the wanted screen could not be shown at that specific moment.
 
-# App Model
+# Models
 To be able to handle data obtained from the API's, a couple of models have been created.
 
 All this models conform to `Codable` protocol, making so easy to parse json data and encode in case of needing it (Like CoreData needs).
@@ -75,4 +75,10 @@ All the models used around the app have two parts:
 - Domain Model
 
 The different could not be obvious on simpler screens. However, on a large scale feature the json required could be amazingly big. To deal with this, an infrastructure model is created to fetch all data the feature requires at once and then to obtains smaller domains models with just the amount of required data (no more!!).
+
+# Builders
+Builder pattern is used every time a screen/feature is instantiated. It helps up to create new instances and take care of complex objects/structs that are required due to our feature architecture.
+This builder is commonly used by our app `Main Coordinator` when navigating between screens.
+
+
 
