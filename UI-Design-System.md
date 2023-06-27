@@ -10,11 +10,12 @@ Having an app with a UI design system, gains a lot of scalability over time and 
 - Fonts
 - Components
 
-Currently the design system is a work in progress and some definitions might be missing!!
+> **Note:** Currently the design system is a work in progress and some definitions might be missing
 
 # Colors
 A `UIColor` and `Color` extension has been added to the project to support UIKit and SwiftUI respectably. They both have the same colors definitions.
-One key point here, its by, having color definition by the context its gonna be used for. For example, a screen background should use `.primaryBackground`, however a label should use `.primaryText`.
+
+One key point here, its having color definition by their semantic use case. For example, a screen background should use `.primaryBackground`, however a label should use `.primaryText`.
 
 # Fonts
 
