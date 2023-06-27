@@ -13,9 +13,10 @@ It is swiftUI based and has been integrated into this UIKit project by wrapping 
 ## Product List Screen <a name="ProductListScreenID"></a>
 <img src="https://github.com/lelalexi/MLMini/assets/32463563/2dc3bc8a-2449-494f-af8f-98ff84cefc69" alt="MLMini Product List Screen" width="250"/>
 
-Shows a list of products for a given search result and gives users the ability to select one of those selected items to display the detail of that item.
+Shows a list of products for a given search result and gives users the ability to select one of those selected items to display the item detail.
 
-It is UIKit based with programmatic views and xibs for tableview rehusable cells.
+It is UIKit based with programmatic views and xibs for tableview rehusable cells. 
+
 
 ## Product Detail Screen <a name="ProductDetailScreenID"></a>
 
