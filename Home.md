@@ -1,4 +1,5 @@
-MLMini is a lightwheight app of the well known Mercadolibre app available on the Apple's AppStore. Its pretty simple to use and also gets data from their public available API's.
+## Intro
+MLMini is a lightwheight app of the well known Mercadolibre app available on the Apple's AppStore. It's pretty simple to use and also gets data from their public available API's.
 
 At this moment there are 3 screens: `SearchScreen`, `ProductListScreen` and `ProductDetailScreen`. With more coming soon!
 
