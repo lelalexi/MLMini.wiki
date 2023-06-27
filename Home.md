@@ -1,8 +1,10 @@
 # MLMini
 
-MLMini is a lightwheight app of the well known Mercadolibre app available on the Apple's AppStore. Its pretty simple to use and also gets data from their public available API's, so what you are seeing is the same data used by the app on the AppStore.
+MLMini is a lightwheight app of the well known Mercadolibre app available on the Apple's AppStore. Its pretty simple to use and also gets data from their public available API's.
 
-At this moment there are 3 screens: `SearchScreen`, `ProductListScreen` and `ProductDetailScreen`. With more comming soon!
+At this moment there are 3 screens: `SearchScreen`, `ProductListScreen` and `ProductDetailScreen`. With more coming soon!
+
+These screens were built by using SwiftUI, programmatic UIKit views and Xib's from a storyboard. Eventually they are gonna be migrated to SwiftUI, cause its the future and apple is killing slowly our UIKit support for their new devices.
 
 ## **Index**   
 1. [The App Design](https://github.com/lelalexi/MLMini/wiki/The-App-design)
