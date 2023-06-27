@@ -9,26 +9,26 @@ At this moment there are 3 screens: `SearchScreen`, `ProductListScreen` and `Pro
 <Insertar diagrama de flujo aqui>
 
 ### Search Screen
+<img src="https://github.com/lelalexi/MLMini/assets/32463563/d1ac0427-0a01-4870-a686-4ce9da2b5de9" alt="MLMini Search Screen" width="250"/>
 
-[20230626_224807_Simulator_Screen Shot - iPhone 14 Pro - 2023-06-20 at 03.26.19.png](assets/20230626_224807_Simulator_Screen Shot - iPhone 14 Pro - 2023-06-20 at 03.26.19.png)
 
 Simple screen with a text field and a search button, the main purpose is to allow a user input and then search it.
 
 It is swiftUI based and has been integrated into this UIKit project by wrapping it with a [UIHostingViewController](https://developer.apple.com/documentation/swiftui/uihostingcontroller)
 
 ### Product List Screen
+<img src="https://github.com/lelalexi/MLMini/assets/32463563/2dc3bc8a-2449-494f-af8f-98ff84cefc69" alt="MLMini Product List Screen" width="250"/>
 
-[20230626_224833_Simulator_Screen Shot - iPhone 14 Pro - 2023-06-20 at 03.26.33.png](assets/20230626_224833_Simulator_Screen Shot - iPhone 14 Pro - 2023-06-20 at 03.26.33.png)
-
-This shows a list of products for a given search result and gives users the ability to select one of those selected items to display the detail of that item.
+Shows a list of products for a given search result and gives users the ability to select one of those selected items to display the detail of that item.
 
 It is UIKit based with programmatic views and xibs for tableview rehusable cells.
 
 ### Product Detail Screen
 
-[20230626_224848_Simulator_Screen Shot - iPhone 14 Pro - 2023-06-20 at 03.26.49.png](assets/20230626_224848_Simulator_Screen Shot - iPhone 14 Pro - 2023-06-20 at 03.26.49.png)
+<img src="https://github.com/lelalexi/MLMini/assets/32463563/f66dddad-c33c-4a4c-9faa-d3f13c70b3de" alt="MLMini Search Screen" width="250"/>
 
-This shows a detail of the product/item itself, showing:
+
+Shows a detail of the product/item itself, showing:
 
 - A carousel of thumbnails.
 - Price
@@ -57,14 +57,14 @@ To ensure quality this component has been tested using snapshots on 3 differents
 
 #### No Found
 
-[20230626_225116_verifySnapshotfor-viewController-withDelay-withName-devices.FeedbackItemNotFoundViewSnapshot_iPhone-Xs-Max.png](assets/20230626_225116_verifySnapshotfor-viewController-withDelay-withName-devices.FeedbackItemNotFoundViewSnapshot_iPhone-Xs-Max.png)
+<img src="https://github.com/lelalexi/MLMini/assets/32463563/1ac9e74a-d110-4403-995b-0fd87f85e660" alt="MLMini Search Screen" width="250"/>
 
 No Found feedback screen is used when the user was trying to search for a list of items and the request returns and empty list as a result. If this screen was not shown here, the user might see an empty list without knowing exactly whats going on. So having its allows the user to know that their search result has zero items.
 
 
 #### Misc Error
 
-[20230626_225137_verifySnapshotfor-viewController-withDelay-withName-devices.FeedbackErrorViewSnapshot_iPhone-Xs-Max.png](assets/20230626_225137_verifySnapshotfor-viewController-withDelay-withName-devices.FeedbackErrorViewSnapshot_iPhone-Xs-Max.png)
+<img src="https://github.com/lelalexi/MLMini/assets/32463563/a74af8dd-9d75-4956-8674-c7e9160323e7" alt="MLMini Search Screen" width="250"/>
 
 Misc Error feedback screen is shown everytime and anywhere in the app when requests fails getting data for an specific screen.
 
