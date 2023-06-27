@@ -1,8 +1,8 @@
-## App Flow
+# App Flow
 
 <Insertar diagrama de flujo aqui>
 
-### Search Screen <a name="SearchScreenID"></a>
+## Search Screen <a name="SearchScreenID"></a>
 <img src="https://github.com/lelalexi/MLMini/assets/32463563/d1ac0427-0a01-4870-a686-4ce9da2b5de9" alt="MLMini Search Screen" width="250"/>
 
 
@@ -10,14 +10,14 @@ Simple screen with a text field and a search button, the main purpose is to allo
 
 It is swiftUI based and has been integrated into this UIKit project by wrapping it with a [UIHostingViewController](https://developer.apple.com/documentation/swiftui/uihostingcontroller)
 
-### Product List Screen <a name="ProductListScreenID"></a>
+## Product List Screen <a name="ProductListScreenID"></a>
 <img src="https://github.com/lelalexi/MLMini/assets/32463563/2dc3bc8a-2449-494f-af8f-98ff84cefc69" alt="MLMini Product List Screen" width="250"/>
 
 Shows a list of products for a given search result and gives users the ability to select one of those selected items to display the detail of that item.
 
 It is UIKit based with programmatic views and xibs for tableview rehusable cells.
 
-### Product Detail Screen <a name="ProductDetailScreenID"></a>
+## Product Detail Screen <a name="ProductDetailScreenID"></a>
 
 <img src="https://github.com/lelalexi/MLMini/assets/32463563/f66dddad-c33c-4a4c-9faa-d3f13c70b3de" alt="MLMini Search Screen" width="250"/>
 
@@ -32,7 +32,7 @@ Shows a detail of the product/item itself, showing:
 - How many items has been sold
 
 
-## User Feedback
+# User Feedback
 
 To give the user a clear idea of what the app is doing at every moment, the app make use of **loading spinners** and a **Feedback component**.
 
@@ -49,14 +49,14 @@ Technically speaking this component is UIKit based with a `type` and a `callback
 
 To ensure quality this component has been tested using snapshots on 3 differents screen sizes.
 
-#### No Found
+### No Found
 
 <img src="https://github.com/lelalexi/MLMini/assets/32463563/1ac9e74a-d110-4403-995b-0fd87f85e660" alt="MLMini Search Screen" width="250"/>
 
 No Found feedback screen is used when the user was trying to search for a list of items and the request returns and empty list as a result. If this screen was not shown here, the user might see an empty list without knowing exactly whats going on. So having its allows the user to know that their search result has zero items.
 
 
-#### Misc Error
+### Misc Error
 
 <img src="https://github.com/lelalexi/MLMini/assets/32463563/a74af8dd-9d75-4956-8674-c7e9160323e7" alt="MLMini Search Screen" width="250"/>
 
