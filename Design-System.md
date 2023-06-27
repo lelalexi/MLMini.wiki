@@ -11,12 +11,21 @@ As this is just a demo app, it's not intended to have a strong, well made and wi
 
 # Components
 
-## Button 
-SwiftUI made with a ButtonStyle parameter to configure it as needed. It comes with 3 configurations availables
+## MLButton 
+Simple SwiftUI configurable button with 3 posible configurations.
 
 | Primary | Secondary | Tertiary |
 | --------- | ----------- | ---------- |
-|         |           |          |
+|![PrimaryButtonGif](https://github.com/lelalexi/MLMini/assets/32463563/c269bcd2-e1eb-4dcf-ad98-80624b374a31)|![SecondaryButton](https://github.com/lelalexi/MLMini/assets/32463563/3ee1da1a-64bb-4139-9ec8-c6d193a9f27e)|![TertiaryButton](https://github.com/lelalexi/MLMini/assets/32463563/98768e3a-b130-4939-abf1-1640632829cc)|
+
+
+### Usage
+
+```Swift
+MLButton(label: "Search", style: .primary){
+            print("Button Was Pressed")
+        }
+```
 
 
 ## Feedback Screen
