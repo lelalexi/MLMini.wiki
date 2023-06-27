@@ -4,7 +4,7 @@ As this is just a demo app, it's not intended to have a strong, well made with a
 As a design system, on our projects is really important to have it as an **only source of truth** for our commonly UI resources used all over the app. 
 This means having just one Color, Fonts and Component definition, and in the case, one of those change its value, it does not require a huge amount of work and time to update it on each place that have been used.
 
-Having a UI design system, makes ours app to gains scalability over time and save us the most precious thing we have... _**Time**_!!. Having a standard set of components, avoids devs to create "new" components every time for the features they are working on. Keep in mind having a collection of the same component over the app, means work, time and a poor user experience. 
+Having a UI design system, makes ours app to gains scalability over time and save us the most precious thing we have... _**Time**_!!. A  standard set of components, avoids devs to create "new" components every time for the features they are working on. Keep in mind by having a collection of the same component over the app, means work, time and a poor user experience. 
 
 - Colors
 - Fonts
