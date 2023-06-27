@@ -18,6 +18,16 @@ A `UIColor` and `Color` extension has been added to the project to support UIKit
 One key point here, its having color definition by their semantic use case. For example, a screen background should use `.primaryBackground`, however a label should use `.primaryText`.
 
 # Fonts
+The chosen typography for this app is `Avenir` in their variations:
+- Avenir-Light
+- Avenir-Medium
+- Avenir-Heavy
+
+At the time today, a font definition with semantic usage is missing.
+> **Note:** Work in progress
+
+# Spacings
+> **Note:** Work in progress
 
 # Components
 
